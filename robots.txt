@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://gasanprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:f7b0f3e3718f22839ff00243ad9ba344ad2a7d712b8114a29d42cacfe6c0487d:+ycxTMckyLE/oPolAslP4Q==
